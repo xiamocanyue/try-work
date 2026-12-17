@@ -99,3 +99,8 @@ add_executable(test_effective_sink_queue_benchmark
 
 target_include_directories(test_effective_sink_queue_benchmark PRIVATE ${EFFECTIVE_LOG_TEST_INCLUDE_DIRS})
 target_link_libraries(test_effective_sink_queue_benchmark PRIVATE effective_log::core)
+
+add_executable(test_sink_parallel test_sink_parallel.cpp)
+target_link_libraries(test_sink_parallel PRIVATE effective_log::core)
+add_test(NAME sink-parallel COMMAND test_sink_parallel)
+set_tests_properties(sink-parallel PROPERTIES TIMEOUT 15)
