@@ -15,10 +15,14 @@
 
 # Dependencies are restored separately; model assets are intentionally omitted.
 effective_log/third_party/
-m_mini_llam/models/
+effective_log/test/asan_demo/results/
+video play/3rdparty/
+video play/resource/pack/
+video play/.vs/
 **/node_modules/
 **/__pycache__/
 *.pyc
+*.mp4
 
 # Generated build, benchmark and runtime files
 **/build/
